@@ -1,0 +1,78 @@
+{
+  "3": {
+    "0.001": {
+      "spiderdecoder": 0.0,
+      "mwpm": 0.0001,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "0.005": {
+      "spiderdecoder": 0.0,
+      "mwpm": 0.0057,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "0.01": {
+      "spiderdecoder": 0.0,
+      "mwpm": 0.0223,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "0.03": {
+      "spiderdecoder": 0.0,
+      "mwpm": 0.1371,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "0.05": {
+      "spiderdecoder": 0.0,
+      "mwpm": 0.268,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "0.1": {
+      "spiderdecoder": 0.0002,
+      "mwpm": 0.4509,
+      "precision": 0.9985795454545454,
+      "recall": 1.0
+    }
+  },
+  "5": {
+    "0.001": {
+      "spiderdecoder": 0.0,
+      "mwpm": 0.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "0.005": {
+      "spiderdecoder": 0.0,
+      "mwpm": 0.0054,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "0.01": {
+      "spiderdecoder": 0.0,
+      "mwpm": 0.0323,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "0.03": {
+      "spiderdecoder": 0.0003,
+      "mwpm": 0.3181,
+      "precision": 0.9957081545064378,
+      "recall": 1.0
+    },
+    "0.05": {
+      "spiderdecoder": 0.001,
+      "mwpm": 0.4745,
+      "precision": 0.990999099909991,
+      "recall": 1.0
+    },
+    "0.1": {
+      "spiderdecoder": 0.0065,
+      "mwpm": 0.4958,
+      "precision": 0.9697110904007455,
+      "recall": 1.0
+    }
+  }
+}

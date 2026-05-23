@@ -1,0 +1,8 @@
+stim
+pymatching
+torch
+numpy
+matplotlib
+pyzx
+scikit-learn
+pytest
