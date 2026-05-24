@@ -5,9 +5,9 @@ Extends [SpiderTrace](https://github.com/Hope-Alemayehu/SpiderTrace).
 
 ## Motivation
 
-Standard decoders — including minimum-weight perfect matching (MWPM) — receive a flat binary syndrome vector: which ancilla qubits fired. This representation discards the *causal structure* of how errors actually moved through the circuit. Two different error configurations can produce identical syndromes via different propagation paths, yet standard decoders have no way to distinguish them.
+Standard decoders including minimum-weight perfect matching (MWPM) receive a flat binary syndrome vector: which ancilla qubits fired. This representation discards the *causal structure* of how errors actually moved through the circuit. Two different error configurations can produce identical syndromes via different propagation paths, yet standard decoders have no way to distinguish them.
 
-SpiderTrace-Decoder changes the input representation. Instead of raw syndrome bits, it feeds the decoder the **per-qubit Pauli state** after errors have been propagated through the circuit's ZX structure using SpiderTrace's engine. The ZX rewriting rules trace exactly how a Pauli error on one qubit becomes correlated errors on other qubits as it passes through Hadamards, CNOTs, and CZ gates. This per-qubit state encodes *causal* information — which error paths were taken, how errors combined at multi-qubit gates — that raw syndrome bits permanently discard. The decoder therefore sees circuit-structure-aware features rather than just measurement outcomes.
+SpiderTrace-Decoder changes the input representation. Instead of raw syndrome bits, it feeds the decoder the **per-qubit Pauli state** after errors have been propagated through the circuit's ZX structure using SpiderTrace's engine. The ZX rewriting rules trace exactly how a Pauli error on one qubit becomes correlated errors on other qubits as it passes through Hadamards, CNOTs, and CZ gates. This per-qubit state encodes *causal* information which error paths were taken, how errors combined at multi-qubit gates — that raw syndrome bits permanently discard. The decoder therefore sees circuit-structure-aware features rather than just measurement outcomes.
 
 ## How it works
 
